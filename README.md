@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#6134](https://github.com/agent-of-empires/agent-of-empires/issues/6134) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🎉 Merged PR [#6205](https://github.com/agent-of-empires/agent-of-empires/pull/6205) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🎉 Merged PR [#6251](https://github.com/agent-of-empires/agent-of-empires/pull/6251) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🎉 Merged PR [#6138](https://github.com/agent-of-empires/agent-of-empires/pull/6138) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#6206](https://github.com/agent-of-empires/agent-of-empires/pull/6206#issuecomment-7262831233) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. ❗ Opened issue [#6293](https://github.com/agent-of-empires/agent-of-empires/issues/6293) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 💪 Opened PR [#6292](https://github.com/agent-of-empires/agent-of-empires/pull/6292) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🗣 Commented on [#6241](https://github.com/agent-of-empires/agent-of-empires/pull/6241#issuecomment-7273453433) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. ℹ️ Assigned issue [#6289](https://github.com/agent-of-empires/agent-of-empires/issues/6289) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🗣 Commented on [#6289](https://github.com/agent-of-empires/agent-of-empires/issues/6289#issuecomment-7273342211) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
