@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6353](https://github.com/agent-of-empires/agent-of-empires/pull/6353#issuecomment-7294362105) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ℹ️ Assigned issue [#6338](https://github.com/agent-of-empires/agent-of-empires/issues/6338) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 💪 Opened PR [#6353](https://github.com/agent-of-empires/agent-of-empires/pull/6353) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. ℹ️ Assigned issue [#6337](https://github.com/agent-of-empires/agent-of-empires/issues/6337) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. ℹ️ Assigned issue [#6339](https://github.com/agent-of-empires/agent-of-empires/issues/6339) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🎉 Merged PR [#6395](https://github.com/agent-of-empires/agent-of-empires/pull/6395) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 💪 Opened PR [#6395](https://github.com/agent-of-empires/agent-of-empires/pull/6395) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🗣 Commented on [#6166](https://github.com/agent-of-empires/agent-of-empires/pull/6166#issuecomment-7304512713) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🗣 Commented on [#6195](https://github.com/agent-of-empires/agent-of-empires/pull/6195#issuecomment-7304331584) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. ❗ Opened issue [#6394](https://github.com/agent-of-empires/agent-of-empires/issues/6394) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
