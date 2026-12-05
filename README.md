@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6474](https://github.com/agent-of-empires/agent-of-empires/pull/6474) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🎉 Merged PR [#6234](https://github.com/agent-of-empires/agent-of-empires/pull/6234) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#6495](https://github.com/agent-of-empires/agent-of-empires/pull/6495#issuecomment-7415192556) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🎉 Merged PR [#6306](https://github.com/agent-of-empires/agent-of-empires/pull/6306) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#6243](https://github.com/agent-of-empires/agent-of-empires/pull/6243#issuecomment-7413919495) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🎉 Merged PR [#6495](https://github.com/agent-of-empires/agent-of-empires/pull/6495) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. ℹ️ Labeled issue [#6579](https://github.com/agent-of-empires/agent-of-empires/issues/6579) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. ℹ️ Labeled issue [#6579](https://github.com/agent-of-empires/agent-of-empires/issues/6579) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. ℹ️ Labeled issue [#6579](https://github.com/agent-of-empires/agent-of-empires/issues/6579) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. ❗ Opened issue [#6579](https://github.com/agent-of-empires/agent-of-empires/issues/6579) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
