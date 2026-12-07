@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6221](https://github.com/agent-of-empires/agent-of-empires/pull/6221#issuecomment-7459545125) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ℹ️ Labeled issue [#6631](https://github.com/agent-of-empires/agent-of-empires/issues/6631) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. ℹ️ Labeled issue [#6631](https://github.com/agent-of-empires/agent-of-empires/issues/6631) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. ℹ️ Labeled issue [#6631](https://github.com/agent-of-empires/agent-of-empires/issues/6631) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. ❗ Opened issue [#6631](https://github.com/agent-of-empires/agent-of-empires/issues/6631) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#6195](https://github.com/agent-of-empires/agent-of-empires/pull/6195#issuecomment-7483368398) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 🎉 Merged PR [#6219](https://github.com/agent-of-empires/agent-of-empires/pull/6219) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🗣 Commented on [#6206](https://github.com/agent-of-empires/agent-of-empires/pull/6206#issuecomment-7482645049) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. ❗ Opened issue [#6667](https://github.com/agent-of-empires/agent-of-empires/issues/6667) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🔒 Closed issue [#6666](https://github.com/agent-of-empires/agent-of-empires/issues/6666) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
