@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7356](https://github.com/agent-of-empires/agent-of-empires/issues/7356#issuecomment-7842571237) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🗣 Commented on [#6533](https://github.com/agent-of-empires/agent-of-empires/pull/6533#issuecomment-7842534740) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#7279](https://github.com/agent-of-empires/agent-of-empires/pull/7279#issuecomment-7842535175) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🗣 Commented on [#92](https://github.com/agent-of-empires/plugin-github/pull/92#issuecomment-7842534342) in [agent-of-empires/plugin-github](https://github.com/agent-of-empires/plugin-github)
-5. 🗣 Commented on [#5289](https://github.com/agent-of-empires/agent-of-empires/issues/5289#issuecomment-7842533889) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🎉 Merged PR [#7350](https://github.com/agent-of-empires/agent-of-empires/pull/7350) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. ❗ Opened issue [#7424](https://github.com/agent-of-empires/agent-of-empires/issues/7424) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🎉 Merged PR [#7349](https://github.com/agent-of-empires/agent-of-empires/pull/7349) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🗣 Commented on [#7356](https://github.com/agent-of-empires/agent-of-empires/issues/7356#issuecomment-7853294650) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🗣 Commented on [#7354](https://github.com/agent-of-empires/agent-of-empires/pull/7354#issuecomment-7853279365) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
