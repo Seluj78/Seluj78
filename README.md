@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7293](https://github.com/agent-of-empires/agent-of-empires/pull/7293#issuecomment-7820639548) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🗣 Commented on [#7293](https://github.com/agent-of-empires/agent-of-empires/pull/7293#issuecomment-7820635400) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#7306](https://github.com/agent-of-empires/agent-of-empires/issues/7306#issuecomment-7819939910) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🔒 Closed issue [#7306](https://github.com/agent-of-empires/agent-of-empires/issues/7306) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🔒 Closed issue [#7277](https://github.com/agent-of-empires/agent-of-empires/issues/7277) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🎉 Merged PR [#7293](https://github.com/agent-of-empires/agent-of-empires/pull/7293) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. ℹ️ Assigned issue [#7208](https://github.com/agent-of-empires/agent-of-empires/issues/7208) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. ℹ️ Assigned issue [#6301](https://github.com/agent-of-empires/agent-of-empires/issues/6301) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. ℹ️ Assigned issue [#6652](https://github.com/agent-of-empires/agent-of-empires/issues/6652) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. ℹ️ Assigned issue [#3582](https://github.com/agent-of-empires/agent-of-empires/issues/3582) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
