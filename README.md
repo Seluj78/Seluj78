@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7347](https://github.com/agent-of-empires/agent-of-empires/pull/7347) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🗣 Commented on [#7348](https://github.com/agent-of-empires/agent-of-empires/pull/7348#issuecomment-7855096900) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#7317](https://github.com/agent-of-empires/agent-of-empires/pull/7317#issuecomment-7855011785) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. ❗ Opened issue [#7430](https://github.com/agent-of-empires/agent-of-empires/issues/7430) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🎉 Merged PR [#7350](https://github.com/agent-of-empires/agent-of-empires/pull/7350) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#7449](https://github.com/agent-of-empires/agent-of-empires/issues/7449#issuecomment-7863149681) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 🔒 Closed issue [#7147](https://github.com/agent-of-empires/agent-of-empires/issues/7147) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🔒 Closed issue [#7148](https://github.com/agent-of-empires/agent-of-empires/issues/7148) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🎉 Merged PR [#7348](https://github.com/agent-of-empires/agent-of-empires/pull/7348) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🔒 Closed issue [#7146](https://github.com/agent-of-empires/agent-of-empires/issues/7146) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
