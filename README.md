@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#7534](https://github.com/agent-of-empires/agent-of-empires/issues/7534) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ℹ️ Labeled issue [#7534](https://github.com/agent-of-empires/agent-of-empires/issues/7534) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. ❗ Opened issue [#7534](https://github.com/agent-of-empires/agent-of-empires/issues/7534) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🔒 Closed issue [#6366](https://github.com/agent-of-empires/agent-of-empires/issues/6366) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🎉 Merged PR [#7465](https://github.com/agent-of-empires/agent-of-empires/pull/7465) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. ℹ️ Assigned issue [#80](https://github.com/agent-of-empires/plugin-desks/issues/80) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+2. ℹ️ Labeled issue [#80](https://github.com/agent-of-empires/plugin-desks/issues/80) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+3. ℹ️ Labeled issue [#80](https://github.com/agent-of-empires/plugin-desks/issues/80) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+4. ℹ️ Labeled issue [#80](https://github.com/agent-of-empires/plugin-desks/issues/80) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+5. 💪 Opened PR [#91](https://github.com/agent-of-empires/plugin-desks/pull/91) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
