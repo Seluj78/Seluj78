@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#7517](https://github.com/agent-of-empires/agent-of-empires/issues/7517) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ℹ️ Labeled issue [#7668](https://github.com/agent-of-empires/agent-of-empires/issues/7668) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🎉 Merged PR [#52](https://github.com/agent-of-empires/plugin-claude/pull/52) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+2. 🔒 Closed issue [#7517](https://github.com/agent-of-empires/agent-of-empires/issues/7517) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 3. ℹ️ Labeled issue [#7668](https://github.com/agent-of-empires/agent-of-empires/issues/7668) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 4. ℹ️ Labeled issue [#7668](https://github.com/agent-of-empires/agent-of-empires/issues/7668) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. ❗ Opened issue [#7668](https://github.com/agent-of-empires/agent-of-empires/issues/7668) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. ℹ️ Labeled issue [#7668](https://github.com/agent-of-empires/agent-of-empires/issues/7668) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
