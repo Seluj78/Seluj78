@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#7882](https://github.com/agent-of-empires/agent-of-empires/issues/7882) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ❗ Opened issue [#7882](https://github.com/agent-of-empires/agent-of-empires/issues/7882) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#7634](https://github.com/agent-of-empires/agent-of-empires/pull/7634#issuecomment-7985675259) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. ℹ️ Assigned issue [#58](https://github.com/agent-of-empires/plugin-claude/issues/58) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
-5. ℹ️ Assigned issue [#7584](https://github.com/agent-of-empires/agent-of-empires/issues/7584) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#7698](https://github.com/agent-of-empires/agent-of-empires/pull/7698#issuecomment-8001179454) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. ℹ️ Labeled issue [#7904](https://github.com/agent-of-empires/agent-of-empires/issues/7904) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. ❗ Opened issue [#7904](https://github.com/agent-of-empires/agent-of-empires/issues/7904) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. ℹ️ Labeled issue [#7904](https://github.com/agent-of-empires/agent-of-empires/issues/7904) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. ℹ️ Labeled issue [#7904](https://github.com/agent-of-empires/agent-of-empires/issues/7904) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
