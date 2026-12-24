@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7938](https://github.com/agent-of-empires/agent-of-empires/pull/7938#issuecomment-8028420050) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🗣 Commented on [#7938](https://github.com/agent-of-empires/agent-of-empires/pull/7938#issuecomment-8028405083) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#7950](https://github.com/agent-of-empires/agent-of-empires/issues/7950#issuecomment-8028072482) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🗣 Commented on [#7849](https://github.com/agent-of-empires/agent-of-empires/pull/7849#issuecomment-8027831237) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#7950](https://github.com/agent-of-empires/agent-of-empires/issues/7950#issuecomment-8026304604) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🔒 Closed issue [#63](https://github.com/agent-of-empires/plugin-claude/issues/63) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+2. 🔒 Closed issue [#62](https://github.com/agent-of-empires/plugin-claude/issues/62) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+3. 🎉 Merged PR [#77](https://github.com/agent-of-empires/plugin-claude/pull/77) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+4. ℹ️ Labeled issue [#90](https://github.com/agent-of-empires/plugin-claude/issues/90) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+5. ℹ️ Labeled issue [#90](https://github.com/agent-of-empires/plugin-claude/issues/90) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
