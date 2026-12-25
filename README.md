@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7950](https://github.com/agent-of-empires/agent-of-empires/issues/7950#issuecomment-8058397187) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🗣 Commented on [#7950](https://github.com/agent-of-empires/agent-of-empires/issues/7950#issuecomment-8052850265) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#7698](https://github.com/agent-of-empires/agent-of-empires/pull/7698#issuecomment-8050251053) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🗣 Commented on [#7950](https://github.com/agent-of-empires/agent-of-empires/issues/7950#issuecomment-8049275423) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#7950](https://github.com/agent-of-empires/agent-of-empires/issues/7950#issuecomment-8049255891) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#92](https://github.com/agent-of-empires/plugin-claude/issues/92#issuecomment-8070556925) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+2. 🔒 Closed issue [#92](https://github.com/agent-of-empires/plugin-claude/issues/92) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+3. 🎉 Merged PR [#69](https://github.com/agent-of-empires/plugin-claude/pull/69) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+4. ℹ️ Labeled issue [#92](https://github.com/agent-of-empires/plugin-claude/issues/92) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+5. ❗ Opened issue [#92](https://github.com/agent-of-empires/plugin-claude/issues/92) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
