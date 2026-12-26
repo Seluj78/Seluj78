@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7634](https://github.com/agent-of-empires/agent-of-empires/pull/7634#issuecomment-8080361389) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🔒 Closed issue [#7956](https://github.com/agent-of-empires/agent-of-empires/issues/7956) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#92](https://github.com/agent-of-empires/plugin-claude/issues/92#issuecomment-8070556925) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
-4. 🔒 Closed issue [#92](https://github.com/agent-of-empires/plugin-claude/issues/92) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
-5. 🎉 Merged PR [#69](https://github.com/agent-of-empires/plugin-claude/pull/69) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+1. 🔒 Closed issue [#60](https://github.com/agent-of-empires/plugin-claude/issues/60) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+2. 🗣 Commented on [#80](https://github.com/agent-of-empires/plugin-claude/issues/80#issuecomment-8089604092) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+3. 🔒 Closed issue [#7976](https://github.com/agent-of-empires/agent-of-empires/issues/7976) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🗣 Commented on [#82](https://github.com/agent-of-empires/plugin-claude/pull/82#issuecomment-8089451287) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+5. 🗣 Commented on [#82](https://github.com/agent-of-empires/plugin-claude/pull/82#issuecomment-8089447911) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
