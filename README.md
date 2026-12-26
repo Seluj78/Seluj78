@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#7698](https://github.com/agent-of-empires/agent-of-empires/pull/7698#issuecomment-8097398972) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🗣 Commented on [#7698](https://github.com/agent-of-empires/agent-of-empires/pull/7698#issuecomment-8097398566) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🗣 Commented on [#8012](https://github.com/agent-of-empires/agent-of-empires/issues/8012#issuecomment-8097295050) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🗣 Commented on [#82](https://github.com/agent-of-empires/plugin-claude/pull/82#issuecomment-8096960410) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
-5. ℹ️ Labeled issue [#8012](https://github.com/agent-of-empires/agent-of-empires/issues/8012) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. ℹ️ Labeled issue [#8043](https://github.com/agent-of-empires/agent-of-empires/issues/8043) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. ℹ️ Labeled issue [#8043](https://github.com/agent-of-empires/agent-of-empires/issues/8043) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. ℹ️ Labeled issue [#8043](https://github.com/agent-of-empires/agent-of-empires/issues/8043) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. ❗ Opened issue [#8043](https://github.com/agent-of-empires/agent-of-empires/issues/8043) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. ℹ️ Assigned issue [#7799](https://github.com/agent-of-empires/agent-of-empires/issues/7799) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
