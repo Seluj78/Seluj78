@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#8276](https://github.com/agent-of-empires/agent-of-empires/pull/8276) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🔒 Closed issue [#8205](https://github.com/agent-of-empires/agent-of-empires/issues/8205) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 💪 Opened PR [#8268](https://github.com/agent-of-empires/agent-of-empires/pull/8268) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🗣 Commented on [#7698](https://github.com/agent-of-empires/agent-of-empires/pull/7698#issuecomment-8130521087) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#8252](https://github.com/agent-of-empires/agent-of-empires/pull/8252#issuecomment-8130204394) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. ℹ️ Labeled issue [#8286](https://github.com/agent-of-empires/agent-of-empires/issues/8286) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. ❗ Opened issue [#8286](https://github.com/agent-of-empires/agent-of-empires/issues/8286) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🔒 Closed issue [#8139](https://github.com/agent-of-empires/agent-of-empires/issues/8139) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🗣 Commented on [#8207](https://github.com/agent-of-empires/agent-of-empires/pull/8207#issuecomment-8135411806) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🗣 Commented on [#7554](https://github.com/agent-of-empires/agent-of-empires/issues/7554#issuecomment-8134756251) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
