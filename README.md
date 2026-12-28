@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#8286](https://github.com/agent-of-empires/agent-of-empires/issues/8286) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ❗ Opened issue [#8286](https://github.com/agent-of-empires/agent-of-empires/issues/8286) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🔒 Closed issue [#8139](https://github.com/agent-of-empires/agent-of-empires/issues/8139) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🗣 Commented on [#8207](https://github.com/agent-of-empires/agent-of-empires/pull/8207#issuecomment-8135411806) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#7554](https://github.com/agent-of-empires/agent-of-empires/issues/7554#issuecomment-8134756251) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#8203](https://github.com/agent-of-empires/agent-of-empires/pull/8203#issuecomment-8146078079) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 🗣 Commented on [#8203](https://github.com/agent-of-empires/agent-of-empires/pull/8203#issuecomment-8146077302) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🔒 Closed issue [#6182](https://github.com/agent-of-empires/agent-of-empires/issues/6182) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🎉 Merged PR [#8149](https://github.com/agent-of-empires/agent-of-empires/pull/8149) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🔒 Closed issue [#8200](https://github.com/agent-of-empires/agent-of-empires/issues/8200) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
