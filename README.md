@@ -39,9 +39,9 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#8356](https://github.com/agent-of-empires/agent-of-empires/issues/8356) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. ❗ Opened issue [#8356](https://github.com/agent-of-empires/agent-of-empires/issues/8356) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. ℹ️ Assigned issue [#8039](https://github.com/agent-of-empires/agent-of-empires/issues/8039) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#8180](https://github.com/agent-of-empires/agent-of-empires/pull/8180#issuecomment-8171956006) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 🗣 Commented on [#7698](https://github.com/agent-of-empires/agent-of-empires/pull/7698#issuecomment-8171010274) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🗣 Commented on [#8155](https://github.com/agent-of-empires/agent-of-empires/pull/8155#issuecomment-8168751788) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 4. 🗣 Commented on [#8039](https://github.com/agent-of-empires/agent-of-empires/issues/8039#issuecomment-8163945679) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 5. ℹ️ Labeled issue [#228](https://github.com/agent-of-empires/cityhall/issues/228) in [agent-of-empires/cityhall](https://github.com/agent-of-empires/cityhall)
 <!--END_SECTION:activity-->
