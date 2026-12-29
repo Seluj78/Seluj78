@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#287](https://github.com/agent-of-empires/plugin-desks/issues/287) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
-2. ❗ Opened issue [#287](https://github.com/agent-of-empires/plugin-desks/issues/287) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
-3. ℹ️ Labeled issue [#8406](https://github.com/agent-of-empires/agent-of-empires/issues/8406) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. ℹ️ Labeled issue [#8406](https://github.com/agent-of-empires/agent-of-empires/issues/8406) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. ℹ️ Labeled issue [#8406](https://github.com/agent-of-empires/agent-of-empires/issues/8406) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#8441](https://github.com/agent-of-empires/agent-of-empires/pull/8441#issuecomment-8195762360) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 💪 Opened PR [#8441](https://github.com/agent-of-empires/agent-of-empires/pull/8441) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. ❗ Opened issue [#112](https://github.com/agent-of-empires/plugin-claude/issues/112) in [agent-of-empires/plugin-claude](https://github.com/agent-of-empires/plugin-claude)
+4. ❗ Opened issue [#4369](https://github.com/mozilla-ai/otari/issues/4369) in [mozilla-ai/otari](https://github.com/mozilla-ai/otari)
+5. ❗ Opened issue [#4368](https://github.com/mozilla-ai/otari/issues/4368) in [mozilla-ai/otari](https://github.com/mozilla-ai/otari)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
