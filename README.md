@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#8368](https://github.com/agent-of-empires/agent-of-empires/issues/8368) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🔒 Closed issue [#5406](https://github.com/agent-of-empires/agent-of-empires/issues/5406) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🎉 Merged PR [#8462](https://github.com/agent-of-empires/agent-of-empires/pull/8462) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 🔒 Closed issue [#287](https://github.com/agent-of-empires/plugin-desks/issues/287) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
-5. 🎉 Merged PR [#303](https://github.com/agent-of-empires/plugin-desks/pull/303) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+1. 🔒 Closed issue [#8414](https://github.com/agent-of-empires/agent-of-empires/issues/8414) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 💪 Opened PR [#8514](https://github.com/agent-of-empires/agent-of-empires/pull/8514) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 🔒 Closed issue [#300](https://github.com/agent-of-empires/plugin-desks/issues/300) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+4. 🎉 Merged PR [#301](https://github.com/agent-of-empires/plugin-desks/pull/301) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
+5. 🔒 Closed issue [#299](https://github.com/agent-of-empires/plugin-desks/issues/299) in [agent-of-empires/plugin-desks](https://github.com/agent-of-empires/plugin-desks)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
