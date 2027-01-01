@@ -39,11 +39,11 @@
 ### :zap: Recent Github Activity
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8697](https://github.com/agent-of-empires/agent-of-empires/pull/8697) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-2. 🎉 Merged PR [#8581](https://github.com/agent-of-empires/agent-of-empires/pull/8581) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-3. 🔒 Closed issue [#6169](https://github.com/agent-of-empires/agent-of-empires/issues/6169) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-4. 💪 Opened PR [#8699](https://github.com/agent-of-empires/agent-of-empires/pull/8699) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
-5. 🗣 Commented on [#8550](https://github.com/agent-of-empires/agent-of-empires/pull/8550#issuecomment-8263031456) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+1. 🗣 Commented on [#8618](https://github.com/agent-of-empires/agent-of-empires/pull/8618#issuecomment-8269707939) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+2. 🗣 Commented on [#8315](https://github.com/agent-of-empires/agent-of-empires/pull/8315#issuecomment-8269117525) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+3. 💪 Opened PR [#8710](https://github.com/agent-of-empires/agent-of-empires/pull/8710) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+4. 🗣 Commented on [#8209](https://github.com/agent-of-empires/agent-of-empires/pull/8209#issuecomment-8268839972) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+5. 🗣 Commented on [#8505](https://github.com/agent-of-empires/agent-of-empires/pull/8505#issuecomment-8268839075) in [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
 <!--END_SECTION:activity-->
 
 ### :zap: Github Stats
